@@ -1,0 +1,5 @@
+# Install CUDA-enabled PyTorch first using the PyTorch installer.
+transformers==4.57.6
+accelerate==1.12.0
+peft==0.17.1
+soundfile>=0.12,<1
