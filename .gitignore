@@ -51,3 +51,16 @@ transkript_*.txt
 *.arrow
 *.h5
 *.safetensors.index.json
+
+# Inference packages and local media exports
+*.arpa
+*.model
+*.vtt
+*.mp4
+*.gguf
+*.onnx.data
+*.exe
+*.dll
+*.so
+/tamil-asr/
+/sri-lankan-tamil-asr/

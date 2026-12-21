@@ -4,6 +4,20 @@ Train and evaluate Tamil speech recognition models for Bible readings and sermon
 
 To transcribe a recording with an existing model, use [Multilingual Sermon ASR](https://github.com/asw-02/multilingual-sermon-asr). You can run each project independently.
 
+## Sri Lankan Tamil Christian Sermon ASR
+
+[Model and access request](https://huggingface.co/Asw02/SriLankanTamilChristianSermon-ASR) · [Public evaluation protocol](https://huggingface.co/datasets/Asw02/SriLankanTamilChristianSermon-ASR-figures/blob/main/benchmarks/methodology.md) · [Score your own transcripts](docs/sermon-evaluation.md)
+
+V11 E3 transcribes Sri Lankan Tamil sermons with IndicConformer CTC and a fixed KenLM beam decoder. The Hugging Face release includes a portable Python decoder and long-recording transcription with TXT, SRT, WebVTT and JSON output. Access to the model files is reviewed individually. The scoring command in this repository works offline without model access.
+
+| Test set | Clips | Strict WER | Adjusted WER | CER |
+| --- | ---: | ---: | ---: | ---: |
+| Sermons | 389 | 20.47% | 18.53% | 5.55% |
+| Same sermons plus Bible readings | 496 | 18.45% | 15.67% | 4.45% |
+| Common Voice 22 Tamil, Sri Lanka and Jaffna labels | 196 | 33.46% | 19.82% | 3.56% |
+
+The sermon test uses held-out recordings from three speakers also present in training. The read-speech sample contains only two speakers. Adjusted WER accepts selected variants. Compare it only under the same rules. These results measure short clips and do not assess long-form segmentation.
+
 ## Getting started
 
 Use Python 3.11 in an isolated environment. The test suite checks dataset conversion, timestamp parsing, Tamil normalization, scoring and the training dashboard. It runs on CPU without downloading weights.
