@@ -64,3 +64,5 @@ transkript_*.txt
 *.so
 /tamil-asr/
 /sri-lankan-tamil-asr/
+
+/.models/
